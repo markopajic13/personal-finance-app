@@ -73,6 +73,10 @@ body {
   padding-right: $spacing300;
 }
 
+.sidebar__list li {
+  margin-bottom: $spacing50;
+}
+
 .sidebar__toggle {
   @include text-preset-3;
   background: none;
@@ -111,10 +115,13 @@ body {
   grid-column: 1 / -1;
   @include text-preset-1;
   color: $grey900;
+  padding: $spacing100 0;
+  margin-bottom: $spacing100;
 }
 
 .summary-card {
   grid-column: span 4;
+  margin-bottom: $spacing100;
   background-color: $white;
   padding: $spacing300;
   border-radius: $spacing150;
@@ -512,13 +519,31 @@ body {
   }
 }
 
-@include tablet {
-  .main {
-    padding: $spacing500 $spacing500 10.6rem;
+@include desktop {
+  .pots__content {
+    align-items: center;
   }
 
-  .main__title {
-    margin-bottom: 1.8rem;
+  .pots__total {
+    min-height: 11rem;
+  }
+
+  .transactions {
+    gap: $spacing400;
+  }
+
+  .transactions__item {
+    padding: 1.95rem 0;
+  }
+
+  .budget-card__content {
+    padding: 3.1rem 0;
+  }
+}
+
+@include tablet {
+  .main {
+    padding: $spacing400 $spacing500 10.6rem;
   }
 
   .sidebar {
@@ -545,6 +570,11 @@ body {
 
   .sidebar__list li {
     flex: 0 0 10.4rem;
+    margin-bottom: 0;
+  }
+
+  .summary-card {
+    margin-bottom: 0;
   }
 
   .sidebar__link {
@@ -636,9 +666,14 @@ body {
     margin-bottom: $spacing200;
   }
 
+  .main__title--overview {
+    padding: 0;
+  }
+
   .summary-card {
     grid-column: 1 / -1;
     padding: $spacing250;
+    margin-bottom: -$spacing50;
   }
 
   .pots,
@@ -649,7 +684,7 @@ body {
   }
 
   .pots {
-    margin-top: $spacing200;
+    margin-top: $spacing250;
   }
 
   .pots__content {
