@@ -23,6 +23,301 @@ a {
   text-decoration: none;
 }
 
+.transaction-list {
+  grid-column: 1/-1;
+  background-color: #ffffff;
+  padding: 3.2rem;
+  border-radius: 1.2rem;
+}
+.transaction-list__filters {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+}
+.transaction-list__search {
+  display: flex;
+  align-items: center;
+  width: 32rem;
+  min-width: 0;
+  margin-right: auto;
+  padding: 1.2rem 2rem;
+  border: 1px solid #98908b;
+  border-radius: 0.8rem;
+}
+.transaction-list__input {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  flex: 1;
+  min-width: 0;
+  border: none;
+}
+.transaction-list__filter {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #696868;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.transaction-list__dropdown {
+  position: relative;
+  flex-shrink: 0;
+}
+.transaction-list__button {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #201f24;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 1.2rem 2rem;
+  background-color: #ffffff;
+  border: 1px solid #98908b;
+  border-radius: 0.8rem;
+}
+.transaction-list__filter-icon {
+  display: none;
+}
+.transaction-list__menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  max-height: 30rem;
+  overflow-y: auto;
+  margin-top: 1.6rem;
+  padding: 0 2rem;
+  background-color: #ffffff;
+  border-radius: 0.8rem;
+  box-shadow: 0 4px 24px rgba(32, 31, 36, 0.25);
+}
+.transaction-list__option {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #201f24;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid #f2f2f2;
+  cursor: pointer;
+}
+.transaction-list__option:last-child {
+  border-bottom: none;
+}
+.transaction-list__option--active {
+  font-weight: 700;
+}
+.transaction-list__header {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #696868;
+  display: grid;
+  grid-template-columns: 1fr 12rem 12rem 20rem;
+  gap: 3.2rem;
+  align-items: center;
+  margin-top: 2.4rem;
+  padding: 1.2rem 1.6rem;
+  border-bottom: 1px solid #f2f2f2;
+}
+.transaction-list__header-amount {
+  text-align: right;
+}
+.transaction-list__list {
+  margin-top: 0.8rem;
+}
+.transaction-list__item {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 1.6rem;
+  border-bottom: 1px solid #f2f2f2;
+}
+.transaction-list__item:last-child {
+  border-bottom: none;
+}
+.transaction-list__avatar {
+  width: 4rem;
+  border-radius: 50%;
+}
+.transaction-list__person {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 3.2rem;
+}
+.transaction-list__name {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  font-weight: 700;
+  color: #201f24;
+  margin-right: auto;
+}
+.transaction-list__info {
+  display: flex;
+  align-items: center;
+  gap: 3.2rem;
+  margin-left: 1.6rem;
+}
+.transaction-list__category, .transaction-list__date {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #696868;
+  width: 12rem;
+}
+.transaction-list__amount {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  font-weight: 700;
+  color: #201f24;
+  width: 20rem;
+  text-align: right;
+}
+.transaction-list__amount--positive {
+  color: #277c78;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3.2rem;
+}
+.pagination__button {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #201f24;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 0.8rem 1.6rem;
+  background-color: #ffffff;
+  border: 1px solid #98908b;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.pagination__button:hover {
+  color: #ffffff;
+  background-color: #98908b;
+}
+.pagination__pages {
+  display: flex;
+  gap: 0.8rem;
+  min-width: 0;
+}
+.pagination__page {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #201f24;
+  width: 4rem;
+  height: 4rem;
+  background-color: #ffffff;
+  border: 1px solid #98908b;
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+.pagination__page:hover {
+  color: #ffffff;
+  background-color: #98908b;
+  border-color: #98908b;
+}
+.pagination__page--active, .pagination__page--active:hover {
+  color: #ffffff;
+  background-color: #201f24;
+  border-color: #201f24;
+}
+.pagination__page--dots {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .transaction-list {
+    margin-top: 0;
+  }
+  .transaction-list__search {
+    flex: 1;
+    width: auto;
+    margin-right: 0;
+  }
+  .transaction-list__header {
+    grid-template-columns: 1fr 8rem 8.8rem 8.8rem;
+    padding: 1.2rem 0;
+  }
+  .transaction-list__item {
+    padding: 1.6rem 0;
+  }
+  .transaction-list__category {
+    width: 8rem;
+  }
+  .transaction-list__date,
+  .transaction-list__amount {
+    width: 8.8rem;
+  }
+}
+@media (max-width: 600px) {
+  .transaction-list {
+    padding: 2.4rem 2rem;
+  }
+  .transaction-list__label,
+  .transaction-list__button,
+  .transaction-list__header {
+    display: none;
+  }
+  .transaction-list__filter-icon {
+    display: block;
+  }
+  .transaction-list__item {
+    gap: 1.2rem;
+  }
+  .transaction-list__avatar {
+    width: 3.2rem;
+  }
+  .transaction-list__person {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .transaction-list__info {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 0.4rem;
+    margin-left: 0;
+  }
+  .transaction-list__category,
+  .transaction-list__date,
+  .transaction-list__amount {
+    width: auto;
+  }
+  .pagination__button {
+    padding: 1.2rem 1.6rem;
+  }
+  .pagination__text,
+  .pagination__page--extra {
+    display: none;
+  }
+  .pagination__page--dots {
+    display: block;
+  }
+}
 html {
   font-size: 10px;
 }
@@ -69,7 +364,16 @@ body {
   border-left: 4px solid transparent;
   border-radius: 0 1.2rem 1.2rem 0;
 }
-.sidebar__link--active {
+.sidebar__link .sidebar__icon {
+  opacity: 0.6;
+}
+.sidebar__link:hover {
+  color: #f2f2f2;
+}
+.sidebar__link:hover .sidebar__icon, .sidebar__link--active .sidebar__icon {
+  opacity: 1;
+}
+.sidebar__link--active, .sidebar__link--active:hover {
   background-color: #f8f4f0;
   color: #201f24;
   border-left-color: #277c78;
@@ -77,6 +381,10 @@ body {
 
 .sidebar__list {
   padding-right: 2.4rem;
+}
+
+.sidebar__list li {
+  margin-bottom: 0.4rem;
 }
 
 .sidebar__toggle {
@@ -93,6 +401,15 @@ body {
   align-items: center;
   gap: 1.6rem;
   padding: 1.6rem 3.2rem;
+}
+.sidebar__toggle .sidebar__icon {
+  opacity: 0.6;
+}
+.sidebar__toggle:hover {
+  color: #f2f2f2;
+}
+.sidebar__toggle:hover .sidebar__icon {
+  opacity: 1;
 }
 
 .main {
@@ -111,10 +428,13 @@ body {
   line-height: 120%;
   letter-spacing: 0rem;
   color: #201f24;
+  padding: 0.8rem 0;
+  margin-bottom: 0.8rem;
 }
 
 .summary-card {
   grid-column: span 4;
+  margin-bottom: 0.8rem;
   background-color: #ffffff;
   padding: 2.4rem;
   border-radius: 1.2rem;
@@ -524,12 +844,26 @@ body {
   color: #201f24;
 }
 
-@media (max-width: 768px) {
-  .main {
-    padding: 4rem 4rem 10.6rem;
+@media (min-width: 1025px) {
+  .pots__content {
+    align-items: center;
   }
-  .main__title {
-    margin-bottom: 1.8rem;
+  .pots__total {
+    min-height: 11rem;
+  }
+  .transactions {
+    gap: 3.2rem;
+  }
+  .transactions__item {
+    padding: 1.95rem 0;
+  }
+  .budget-card__content {
+    padding: 3.1rem 0;
+  }
+}
+@media (max-width: 1024px) {
+  .main {
+    padding: 3.2rem 4rem 10.6rem;
   }
   .sidebar {
     position: fixed;
@@ -552,6 +886,10 @@ body {
   }
   .sidebar__list li {
     flex: 0 0 10.4rem;
+    margin-bottom: 0;
+  }
+  .summary-card {
+    margin-bottom: 0;
   }
   .sidebar__link {
     font-size: 1.2rem;
@@ -628,9 +966,13 @@ body {
   .main__title {
     margin-bottom: 1.6rem;
   }
+  .main__title--overview {
+    padding: 0;
+  }
   .summary-card {
     grid-column: 1/-1;
     padding: 2rem;
+    margin-bottom: -0.4rem;
   }
   .pots,
   .transactions,
@@ -639,7 +981,7 @@ body {
     padding: 2.4rem 2rem;
   }
   .pots {
-    margin-top: 1.6rem;
+    margin-top: 2rem;
   }
   .pots__content {
     flex-direction: column;
