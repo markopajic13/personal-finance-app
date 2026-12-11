@@ -48,7 +48,21 @@ body {
   border-left: 4px solid transparent;
   border-radius: 0 $spacing150 $spacing150 0;
 
-  &--active {
+  .sidebar__icon {
+    opacity: 0.6;
+  }
+
+  &:hover {
+    color: $grey100;
+  }
+
+  &:hover .sidebar__icon,
+  &--active .sidebar__icon {
+    opacity: 1;
+  }
+
+  &--active,
+  &--active:hover {
     background-color: $beige100;
     color: $grey900;
     border-left-color: $green;
@@ -70,6 +84,18 @@ body {
   align-items: center;
   gap: $spacing200;
   padding: $spacing200 $spacing400;
+
+  .sidebar__icon {
+    opacity: 0.6;
+  }
+
+  &:hover {
+    color: $grey100;
+  }
+
+  &:hover .sidebar__icon {
+    opacity: 1;
+  }
 }
 
 .main {
