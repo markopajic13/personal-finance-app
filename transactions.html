@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Finance | Transactions</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <img
+          class="sidebar__logo"
+          src="content/Sidebar/Sidebar/Logo.svg"
+          alt="finance"
+        />
+        <nav class="sidebar__nav">
+          <ul class="sidebar__list">
+            <li>
+              <a class="sidebar__link" href="index.html">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/home-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Overview</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link sidebar__link--active" href="transactions.html">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/transactions-active-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Transactions</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link" href="#">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/budgets-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Budgets</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link" href="#">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/pots-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Pots</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link" href="#">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/recurring-bills-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Recurring Bills</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <button class="sidebar__toggle" type="button">
+          <img
+            class="sidebar__icon"
+            src="content/Sidebar/Sidebar/Icons/minimize-menu-icon.svg"
+            alt=""
+          />
+          <span class="sidebar__text">Minimize Menu</span>
+        </button>
+      </aside>
+      <main class="main">
+        <h1 class="main__title">Transactions</h1>
+
+        <section class="transaction-list">
+          <div class="transaction-list__filters">
+            <div class="transaction-list__search">
+              <input
+                class="transaction-list__input"
+                type="text"
+                placeholder="Search transaction"
+              />
+              <img class="transaction-list__icon" src="content/search-icon.svg" alt="" />
+            </div>
+
+            <details class="transaction-list__dropdown">
+              <summary class="transaction-list__filter">
+                <span class="transaction-list__label">Sort by</span>
+                <span class="transaction-list__button">
+                  Latest
+                  <img
+                    class="transaction-list__arrow"
+                    src="content/caret-down-icon.svg"
+                    alt=""
+                  />
+                </span>
+                <img class="transaction-list__filter-icon" src="content/sort-icon.svg" alt="" />
+              </summary>
+              <ul class="transaction-list__menu">
+                <li class="transaction-list__option transaction-list__option--active">Latest</li>
+                <li class="transaction-list__option">Oldest</li>
+                <li class="transaction-list__option">A to Z</li>
+                <li class="transaction-list__option">Z to A</li>
+                <li class="transaction-list__option">Highest</li>
+                <li class="transaction-list__option">Lowest</li>
+              </ul>
+            </details>
+
+            <details class="transaction-list__dropdown">
+              <summary class="transaction-list__filter">
+                <span class="transaction-list__label">Category</span>
+                <span class="transaction-list__button">
+                  All Transactions
+                  <img
+                    class="transaction-list__arrow"
+                    src="content/caret-down-icon.svg"
+                    alt=""
+                  />
+                </span>
+                <img class="transaction-list__filter-icon" src="content/filter-icon.svg" alt="" />
+              </summary>
+              <ul class="transaction-list__menu">
+                <li class="transaction-list__option transaction-list__option--active">All Transactions</li>
+                <li class="transaction-list__option">Entertainment</li>
+                <li class="transaction-list__option">Bills</li>
+                <li class="transaction-list__option">Groceries</li>
+                <li class="transaction-list__option">Dining Out</li>
+                <li class="transaction-list__option">Transportation</li>
+                <li class="transaction-list__option">Personal Care</li>
+                <li class="transaction-list__option">Education</li>
+                <li class="transaction-list__option">Lifestyle</li>
+                <li class="transaction-list__option">Shopping</li>
+                <li class="transaction-list__option">General</li>
+              </ul>
+            </details>
+          </div>
+
+          <div class="transaction-list__header">
+            <span>Recipient / Sender</span>
+            <span>Category</span>
+            <span>Transaction Date</span>
+            <span class="transaction-list__header-amount">Amount</span>
+          </div>
+
+          <ul class="transaction-list__list">
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/emma-richardson.png"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Emma Richardson</span>
+                <span class="transaction-list__category">General</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">19 Aug 2024</span>
+                <span class="transaction-list__amount transaction-list__amount--positive">+$75.50</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/savory-bites-bistro.png"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Savory Bites Bistro</span>
+                <span class="transaction-list__category">Dining Out</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">19 Aug 2024</span>
+                <span class="transaction-list__amount">-$55.50</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/daniel-carter.png"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Daniel Carter</span>
+                <span class="transaction-list__category">General</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">18 Aug 2024</span>
+                <span class="transaction-list__amount">-$42.30</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/sun-park.png"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Sun Park</span>
+                <span class="transaction-list__category">General</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">17 Aug 2024</span>
+                <span class="transaction-list__amount transaction-list__amount--positive">+$120.00</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/urban-services-hub.png"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Urban Services Hub</span>
+                <span class="transaction-list__category">General</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">17 Aug 2024</span>
+                <span class="transaction-list__amount">-$65.00</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/liam-hughes.jpg"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Liam Hughes</span>
+                <span class="transaction-list__category">Groceries</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">15 Aug 2024</span>
+                <span class="transaction-list__amount transaction-list__amount--positive">+$65.75</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/lily-ramirez.jpg"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Lily Ramirez</span>
+                <span class="transaction-list__category">General</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">14 Aug 2024</span>
+                <span class="transaction-list__amount transaction-list__amount--positive">+$50.00</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/ethan-clark.jpg"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Ethan Clark</span>
+                <span class="transaction-list__category">Dining Out</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">13 Aug 2024</span>
+                <span class="transaction-list__amount">-$32.50</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/james-thompson.jpg"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">James Thompson</span>
+                <span class="transaction-list__category">Entertainment</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">11 Aug 2024</span>
+                <span class="transaction-list__amount">-$5.00</span>
+              </div>
+            </li>
+
+            <li class="transaction-list__item">
+              <img
+                class="transaction-list__avatar"
+                src="content/pixel-playground.jpg"
+                alt=""
+              />
+              <div class="transaction-list__person">
+                <span class="transaction-list__name">Pixel Playground</span>
+                <span class="transaction-list__category">Entertainment</span>
+              </div>
+              <div class="transaction-list__info">
+                <span class="transaction-list__date">11 Aug 2024</span>
+                <span class="transaction-list__amount">-$10.00</span>
+              </div>
+            </li>
+          </ul>
+
+          <nav class="pagination">
+            <button class="pagination__button" type="button">
+              <img class="pagination__arrow" src="content/caret-left-icon.svg" alt="" />
+              <span class="pagination__text">Prev</span>
+            </button>
+
+            <div class="pagination__pages">
+              <button class="pagination__page" type="button">1</button>
+              <button class="pagination__page pagination__page--active" type="button">2</button>
+              <button class="pagination__page pagination__page--extra" type="button">3</button>
+              <button class="pagination__page pagination__page--extra" type="button">4</button>
+              <button class="pagination__page pagination__page--dots" type="button">...</button>
+              <button class="pagination__page" type="button">5</button>
+            </div>
+
+            <button class="pagination__button" type="button">
+              <span class="pagination__text">Next</span>
+              <img class="pagination__arrow" src="content/caret-right-icon.svg" alt="" />
+            </button>
+          </nav>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

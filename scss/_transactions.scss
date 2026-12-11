@@ -1,0 +1,316 @@
+@use "variables-colors" as *;
+@use "variables-typography" as *;
+@use "variables-spacing" as *;
+@use "mixins" as *;
+
+.transaction-list {
+  grid-column: 1 / -1;
+  background-color: $white;
+  padding: $spacing400;
+  border-radius: $spacing150;
+
+  &__filters {
+    display: flex;
+    align-items: center;
+    gap: $spacing300;
+  }
+
+  &__search {
+    display: flex;
+    align-items: center;
+    width: 32rem;
+    min-width: 0;
+    margin-right: auto;
+    padding: $spacing150 $spacing250;
+    border: 1px solid $beige500;
+    border-radius: $spacing100;
+  }
+
+  &__input {
+    @include text-preset-4;
+    flex: 1;
+    min-width: 0;
+    border: none;
+  }
+
+  &__filter {
+    @include text-preset-4;
+    color: $grey500;
+    display: flex;
+    align-items: center;
+    gap: $spacing100;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  &__dropdown {
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  &__button {
+    @include text-preset-4;
+    color: $grey900;
+    display: flex;
+    align-items: center;
+    gap: $spacing200;
+    padding: $spacing150 $spacing250;
+    background-color: $white;
+    border: 1px solid $beige500;
+    border-radius: $spacing100;
+  }
+
+  &__filter-icon {
+    display: none;
+  }
+
+  &__menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    max-height: 30rem;
+    overflow-y: auto;
+    margin-top: $spacing200;
+    padding: 0 $spacing250;
+    background-color: $white;
+    border-radius: $spacing100;
+    box-shadow: 0 4px 24px rgba($grey900, 0.25);
+  }
+
+  &__option {
+    @include text-preset-4;
+    color: $grey900;
+    padding: $spacing150 0;
+    border-bottom: 1px solid $grey100;
+    cursor: pointer;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &--active {
+      font-weight: $font-weight-bold;
+    }
+  }
+
+  &__header {
+    @include text-preset-5;
+    color: $grey500;
+    display: grid;
+    grid-template-columns: 1fr 12rem 12rem 20rem;
+    gap: $spacing400;
+    align-items: center;
+    margin-top: $spacing300;
+    padding: $spacing150 $spacing200;
+    border-bottom: 1px solid $grey100;
+  }
+
+  &__header-amount {
+    text-align: right;
+  }
+
+  &__list {
+    margin-top: $spacing100;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: $spacing200;
+    padding: $spacing200;
+    border-bottom: 1px solid $grey100;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__avatar {
+    width: 4rem;
+    border-radius: 50%;
+  }
+
+  &__person {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: $spacing400;
+  }
+
+  &__name {
+    @include text-preset-4-bold;
+    color: $grey900;
+    margin-right: auto;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: $spacing400;
+    margin-left: $spacing200;
+  }
+
+  &__category,
+  &__date {
+    @include text-preset-5;
+    color: $grey500;
+    width: 12rem;
+  }
+
+  &__amount {
+    @include text-preset-4-bold;
+    color: $grey900;
+    width: 20rem;
+    text-align: right;
+
+    &--positive {
+      color: $green;
+    }
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: $spacing400;
+
+  &__button {
+    @include text-preset-4;
+    color: $grey900;
+    display: flex;
+    align-items: center;
+    gap: $spacing200;
+    padding: $spacing100 $spacing200;
+    background-color: $white;
+    border: 1px solid $beige500;
+    border-radius: $spacing100;
+    cursor: pointer;
+    flex-shrink: 0;
+
+    &:hover {
+      color: $white;
+      background-color: $beige500;
+    }
+  }
+
+  &__pages {
+    display: flex;
+    gap: $spacing100;
+    min-width: 0;
+  }
+
+  &__page {
+    @include text-preset-4;
+    color: $grey900;
+    width: 4rem;
+    height: 4rem;
+    background-color: $white;
+    border: 1px solid $beige500;
+    border-radius: $spacing100;
+    cursor: pointer;
+
+    &:hover {
+      color: $white;
+      background-color: $beige500;
+      border-color: $beige500;
+    }
+
+    &--active,
+    &--active:hover {
+      color: $white;
+      background-color: $grey900;
+      border-color: $grey900;
+    }
+
+    &--dots {
+      display: none;
+    }
+  }
+}
+
+@include tablet {
+  .transaction-list {
+    margin-top: 0;
+  }
+
+  .transaction-list__search {
+    flex: 1;
+    width: auto;
+    margin-right: 0;
+  }
+
+  .transaction-list__header {
+    grid-template-columns: 1fr 8rem 8.8rem 8.8rem;
+    padding: $spacing150 0;
+  }
+
+  .transaction-list__item {
+    padding: $spacing200 0;
+  }
+
+  .transaction-list__category {
+    width: 8rem;
+  }
+
+  .transaction-list__date,
+  .transaction-list__amount {
+    width: 8.8rem;
+  }
+}
+
+@include mobile {
+  .transaction-list {
+    padding: $spacing300 $spacing250;
+  }
+
+  .transaction-list__label,
+  .transaction-list__button,
+  .transaction-list__header {
+    display: none;
+  }
+
+  .transaction-list__filter-icon {
+    display: block;
+  }
+
+  .transaction-list__item {
+    gap: $spacing150;
+  }
+
+  .transaction-list__avatar {
+    width: 3.2rem;
+  }
+
+  .transaction-list__person {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $spacing50;
+  }
+
+  .transaction-list__info {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: $spacing50;
+    margin-left: 0;
+  }
+
+  .transaction-list__category,
+  .transaction-list__date,
+  .transaction-list__amount {
+    width: auto;
+  }
+
+  .pagination__button {
+    padding: $spacing150 $spacing200;
+  }
+
+  .pagination__text,
+  .pagination__page--extra {
+    display: none;
+  }
+
+  .pagination__page--dots {
+    display: block;
+  }
+}
