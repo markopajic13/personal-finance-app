@@ -44,6 +44,9 @@ a {
   border: 1px solid #98908b;
   border-radius: 0.8rem;
 }
+.transaction-list__search:hover {
+  border-color: #201f24;
+}
 .transaction-list__input {
   font-size: 1.4rem;
   font-weight: 400;
@@ -82,6 +85,9 @@ a {
   background-color: #ffffff;
   border: 1px solid #98908b;
   border-radius: 0.8rem;
+}
+.transaction-list__button:hover {
+  border-color: #201f24;
 }
 .transaction-list__filter-icon {
   display: none;
@@ -553,6 +559,25 @@ body {
 }
 .main__button:hover {
   background-color: #696868;
+}
+
+.pots__link img,
+.budget-card__link img,
+.transactions__link img,
+.bills__link img {
+  opacity: 0.6;
+}
+.pots__link:hover,
+.budget-card__link:hover,
+.transactions__link:hover,
+.bills__link:hover {
+  color: #201f24;
+}
+.pots__link:hover img,
+.budget-card__link:hover img,
+.transactions__link:hover img,
+.bills__link:hover img {
+  opacity: 1;
 }
 
 .summary-card {

@@ -146,6 +146,23 @@ body {
   }
 }
 
+.pots__link,
+.budget-card__link,
+.transactions__link,
+.bills__link {
+  img {
+    opacity: 0.6;
+  }
+
+  &:hover {
+    color: $grey900;
+  }
+
+  &:hover img {
+    opacity: 1;
+  }
+}
+
 .summary-card {
   grid-column: span 4;
   margin-bottom: $spacing100;

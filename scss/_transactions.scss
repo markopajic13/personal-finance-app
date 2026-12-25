@@ -24,6 +24,10 @@
     padding: $spacing150 $spacing250;
     border: 1px solid $beige500;
     border-radius: $spacing100;
+
+    &:hover {
+      border-color: $grey900;
+    }
   }
 
   &__input {
@@ -58,6 +62,10 @@
     background-color: $white;
     border: 1px solid $beige500;
     border-radius: $spacing100;
+
+    &:hover {
+      border-color: $grey900;
+    }
   }
 
   &__filter-icon {
