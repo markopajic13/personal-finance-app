@@ -563,7 +563,7 @@ body {
   }
 }
 
-@include desktop {
+@media (min-width: 1440px) {
   .pots__content {
     align-items: center;
   }
@@ -585,7 +585,7 @@ body {
   }
 }
 
-@include tablet {
+@media (max-width: 1439px) {
   .main {
     padding: $spacing400 $spacing500 10.6rem;
   }
@@ -700,7 +700,7 @@ body {
   }
 }
 
-@include mobile {
+@media (max-width: 767px) {
   .main {
     padding: $spacing300 $spacing200 7.6rem;
     gap: $spacing200;

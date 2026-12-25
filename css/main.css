@@ -992,7 +992,7 @@ body {
   color: #201f24;
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 1440px) {
   .pots__content {
     align-items: center;
   }
@@ -1009,7 +1009,7 @@ body {
     padding: 3.1rem 0;
   }
 }
-@media (max-width: 1024px) {
+@media (max-width: 1439px) {
   .main {
     padding: 3.2rem 4rem 10.6rem;
   }
@@ -1106,7 +1106,7 @@ body {
     padding-left: 1.2rem;
   }
 }
-@media (max-width: 600px) {
+@media (max-width: 767px) {
   .main {
     padding: 2.4rem 1.6rem 7.6rem;
     gap: 1.6rem;
