@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Finance | Budgets</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <img
+          class="sidebar__logo"
+          src="content/Sidebar/Sidebar/Logo.svg"
+          alt="finance"
+        />
+        <nav class="sidebar__nav">
+          <ul class="sidebar__list">
+            <li>
+              <a class="sidebar__link" href="index.html">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/home-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Overview</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link" href="transactions.html">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/transactions-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Transactions</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link sidebar__link--active" href="budgets.html">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/budgets-active-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Budgets</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link" href="#">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/pots-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Pots</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="sidebar__link" href="#">
+                <img
+                  class="sidebar__icon"
+                  src="content/Sidebar/Sidebar/Icons/recurring-bills-icon.svg"
+                  alt=""
+                />
+                <span class="sidebar__text">Recurring Bills</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <button class="sidebar__toggle" type="button">
+          <img
+            class="sidebar__icon"
+            src="content/Sidebar/Sidebar/Icons/minimize-menu-icon.svg"
+            alt=""
+          />
+          <span class="sidebar__text">Minimize Menu</span>
+        </button>
+      </aside>
+      <main class="main">
+        <div class="main__header">
+          <h1 class="main__title">Budgets</h1>
+          <button class="main__button" type="button">+ Add New Budget</button>
+        </div>
+
+        <section class="spending-summary">
+          <div class="budget-card__chart spending-summary__chart">
+            <div class="budget-card__chart-center">
+              <p class="budget-card__spent">$338</p>
+              <p class="budget-card__limit">of $975 limit</p>
+            </div>
+          </div>
+
+          <div class="spending-summary__content">
+            <h2 class="spending-summary__title">Spending Summary</h2>
+            <ul class="spending-summary__list">
+              <li class="spending-summary__item">
+                <span class="spending-summary__name spending-summary__name--green">Entertainment</span>
+                <span class="spending-summary__info">
+                  <span class="spending-summary__amount">$15.00</span>
+                  of $50.00
+                </span>
+              </li>
+              <li class="spending-summary__item">
+                <span class="spending-summary__name spending-summary__name--cyan">Bills</span>
+                <span class="spending-summary__info">
+                  <span class="spending-summary__amount">$150.00</span>
+                  of $750.00
+                </span>
+              </li>
+              <li class="spending-summary__item">
+                <span class="spending-summary__name spending-summary__name--yellow">Dining Out</span>
+                <span class="spending-summary__info">
+                  <span class="spending-summary__amount">$133.00</span>
+                  of $75.00
+                </span>
+              </li>
+              <li class="spending-summary__item">
+                <span class="spending-summary__name spending-summary__name--navy">Personal Care</span>
+                <span class="spending-summary__info">
+                  <span class="spending-summary__amount">$40.00</span>
+                  of $100.00
+                </span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

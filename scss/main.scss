@@ -4,6 +4,7 @@
 @use "mixins" as *;
 @use "reset" as *;
 @use "transactions";
+@use "budgets";
 
 html {
   font-size: 10px;
@@ -117,6 +118,49 @@ body {
   color: $grey900;
   padding: $spacing100 0;
   margin-bottom: $spacing100;
+}
+
+.main__header {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing100;
+
+  .main__title {
+    margin-bottom: 0;
+  }
+}
+
+.main__button {
+  @include text-preset-4-bold;
+  color: $white;
+  background-color: $grey900;
+  border: none;
+  border-radius: $spacing100;
+  padding: $spacing200;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $grey500;
+  }
+}
+
+.pots__link,
+.budget-card__link,
+.transactions__link,
+.bills__link {
+  img {
+    opacity: 0.6;
+  }
+
+  &:hover {
+    color: $grey900;
+  }
+
+  &:hover img {
+    opacity: 1;
+  }
 }
 
 .summary-card {
@@ -519,7 +563,7 @@ body {
   }
 }
 
-@include desktop {
+@media (min-width: 1440px) {
   .pots__content {
     align-items: center;
   }
@@ -541,7 +585,7 @@ body {
   }
 }
 
-@include tablet {
+@media (max-width: 1439px) {
   .main {
     padding: $spacing400 $spacing500 10.6rem;
   }
@@ -656,7 +700,7 @@ body {
   }
 }
 
-@include mobile {
+@media (max-width: 767px) {
   .main {
     padding: $spacing300 $spacing200 7.6rem;
     gap: $spacing200;
