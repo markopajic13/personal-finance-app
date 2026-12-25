@@ -1,0 +1,103 @@
+@use "variables-colors" as *;
+@use "variables-typography" as *;
+@use "variables-spacing" as *;
+@use "mixins" as *;
+
+.spending-summary {
+  grid-column: span 5;
+  align-self: start;
+  background-color: $white;
+  padding: $spacing400;
+  border-radius: $spacing150;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing400;
+
+  &__chart {
+    margin: $spacing250 auto;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing300;
+  }
+
+  &__title {
+    @include text-preset-2;
+    color: $grey900;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing200;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: $spacing200;
+    border-bottom: 1px solid $grey100;
+
+    &:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+  }
+
+  &__name {
+    @include text-preset-4;
+    color: $grey500;
+    padding-left: $spacing200;
+    border-left: $spacing50 solid;
+
+    &--green {
+      border-color: $green;
+    }
+
+    &--cyan {
+      border-color: $cyan;
+    }
+
+    &--yellow {
+      border-color: $yellow;
+    }
+
+    &--navy {
+      border-color: $navy;
+    }
+  }
+
+  &__info {
+    @include text-preset-5;
+    color: $grey500;
+  }
+
+  &__amount {
+    @include text-preset-3;
+    color: $grey900;
+    margin-right: $spacing50;
+  }
+}
+
+@include tablet {
+  .spending-summary {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .spending-summary__content {
+    flex: 1;
+  }
+}
+
+@include mobile {
+  .spending-summary {
+    flex-direction: column;
+    align-items: stretch;
+    padding: $spacing300 $spacing250;
+  }
+}

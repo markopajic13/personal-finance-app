@@ -318,6 +318,101 @@ a {
     display: block;
   }
 }
+.spending-summary {
+  grid-column: span 5;
+  align-self: start;
+  background-color: #ffffff;
+  padding: 3.2rem;
+  border-radius: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.2rem;
+}
+.spending-summary__chart {
+  margin: 2rem auto;
+}
+.spending-summary__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+.spending-summary__title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0rem;
+  color: #201f24;
+}
+.spending-summary__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+.spending-summary__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.6rem;
+  border-bottom: 1px solid #f2f2f2;
+}
+.spending-summary__item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.spending-summary__name {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #696868;
+  padding-left: 1.6rem;
+  border-left: 0.4rem solid;
+}
+.spending-summary__name--green {
+  border-color: #277c78;
+}
+.spending-summary__name--cyan {
+  border-color: #82c9d7;
+}
+.spending-summary__name--yellow {
+  border-color: #f2cdac;
+}
+.spending-summary__name--navy {
+  border-color: #626070;
+}
+.spending-summary__info {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #696868;
+}
+.spending-summary__amount {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  color: #201f24;
+  margin-right: 0.4rem;
+}
+
+@media (max-width: 1024px) {
+  .spending-summary {
+    grid-column: 1/-1;
+    flex-direction: row;
+    align-items: center;
+  }
+  .spending-summary__content {
+    flex: 1;
+  }
+}
+@media (max-width: 600px) {
+  .spending-summary {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 2.4rem 2rem;
+  }
+}
 html {
   font-size: 10px;
 }
@@ -430,6 +525,34 @@ body {
   color: #201f24;
   padding: 0.8rem 0;
   margin-bottom: 0.8rem;
+}
+
+.main__header {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+.main__header .main__title {
+  margin-bottom: 0;
+}
+
+.main__button {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #201f24;
+  border: none;
+  border-radius: 0.8rem;
+  padding: 1.6rem;
+  cursor: pointer;
+}
+.main__button:hover {
+  background-color: #696868;
 }
 
 .summary-card {

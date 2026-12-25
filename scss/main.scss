@@ -4,6 +4,7 @@
 @use "mixins" as *;
 @use "reset" as *;
 @use "transactions";
+@use "budgets";
 
 html {
   font-size: 10px;
@@ -117,6 +118,32 @@ body {
   color: $grey900;
   padding: $spacing100 0;
   margin-bottom: $spacing100;
+}
+
+.main__header {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing100;
+
+  .main__title {
+    margin-bottom: 0;
+  }
+}
+
+.main__button {
+  @include text-preset-4-bold;
+  color: $white;
+  background-color: $grey900;
+  border: none;
+  border-radius: $spacing100;
+  padding: $spacing200;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $grey500;
+  }
 }
 
 .summary-card {
